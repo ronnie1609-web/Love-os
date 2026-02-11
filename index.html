@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LOVE.OS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Falling background -->
+  <div class="falling-layer"></div>
+<!-- Emoji Rain Container -->
+<div id="emojiRain"></div>
+
+  <!-- Music Control -->
+  <div class="music-btn off" id="musicBtn">🎶</div>
+  <audio id="bgMusic" loop>
+    <source src="assets/music/love.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <div class="lock-card pop">
+      <h1>LOVE.OS 💕</h1>
+
+      <p class="message">
+        Hi love 💋<br>
+        This space is wrapped in feelings,<br>
+        waiting for the right moment 💌
+      </p>
+
+      <div class="countdown">
+        <div class="time-box"><span id="days">00</span><small>Days</small></div>
+        <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+        <div class="time-box"><span id="minutes">00</span><small>Minutes</small></div>
+        <div class="time-box"><span id="seconds">00</span><small>Seconds</small></div>
+      </div>
+
+      <div class="locked">🔒 Locked</div>
+
+      <p class="footer-text">
+        Unlocks on<br>
+        <strong>14 February 2026 · 00:01 AM</strong>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
